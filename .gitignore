@@ -1,3 +1,11 @@
+# secrets - never commit your API key
 config.txt
+*.env
+
+# generated reports (contain people's contact details)
 *.xlsx
+20*-*-*/
+
+# python clutter
 __pycache__/
+*.pyc
